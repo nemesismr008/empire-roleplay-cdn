@@ -1,128 +1,107 @@
 <div align="center">
 
-<img src="media/logo.jpg" width="118" height="118" style="border-radius:26px;" alt="Empire Roleplay Emblem" />
+<a href="https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest/download/EmpireRoleplay-Release.apk">
+  <img src="media/banner.jpg" width="100%" alt="Empire Roleplay — Your City. Your Rules. Your Empire." />
+</a>
 
-# EMPIRE ROLEPLAY
-
-**Next-Generation Mobile & PC Cross-Play Roleplay Launcher — Crafted for Bangladesh**
-
-[![Version](https://img.shields.io/badge/Version-v1.1_Stable-E8C568?style=for-the-badge&logo=android&logoColor=090A0E)](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-32--bit_%26_64--bit-181A24?style=for-the-badge&labelColor=090A0E)](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest)
-[![Zero Root](https://img.shields.io/badge/Auto_Installer-No_ZArchiver_Needed-34D399?style=for-the-badge&labelColor=090A0E)](#quick-installation-guide)
-[![Discord](https://img.shields.io/badge/Join_Discord-discord.gg%2Fempirebd-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/empirebd)
-
+<br/>
 <br/>
 
 <a href="https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest/download/EmpireRoleplay-Release.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_EMPIRE_ROLEPLAY_APK_(39_MB)-E8C568?style=for-the-badge&logoColor=090A0E" height="46" alt="Download Empire Roleplay APK" />
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_FOR_ANDROID_(v1.1)-E8C568?style=for-the-badge&logo=android&logoColor=090A0E" height="48" alt="Download Empire Roleplay" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://discord.gg/empirebd">
-  <img src="https://img.shields.io/badge/JOIN_OFFICIAL_DISCORD_SERVER-181A24?style=for-the-badge&logo=discord&logoColor=E8C568" height="46" alt="Join Discord" />
+  <img src="https://img.shields.io/badge/JOIN_THE_COMMUNITY-181A24?style=for-the-badge&logo=discord&logoColor=E8C568" height="48" alt="Join Discord" />
 </a>
 
-*No Root Required • 1-Tap In-App Game Files Download • Up to 120 FPS Smooth Gameplay*
+<br/>
+
+<sub><b>Free to Play</b> &nbsp;•&nbsp; <b>Android &amp; PC Cross-Play</b> &nbsp;•&nbsp; <b>Live Voice Chat</b> &nbsp;•&nbsp; <b>Instant In-App Setup</b></sub>
 
 </div>
 
 ---
 
-## Live App Preview
+## Step Into the Streets
+
+**Empire Roleplay** is an open-world multiplayer city built for real roleplay — where every choice writes your story. Start from nothing, build your reputation, run a business, join the force, or take over the streets with your crew.
+
+Whether you are cruising through the city with friends on voice chat or locking in during a high-stakes chase, everything is crafted to feel fast, smooth, and effortless on your phone.
+
+---
 
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="25%">
-      <img src="media/home.jpg" width="210" alt="Home Screen" /><br/>
-      <b>Home &amp; Featured Server</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="media/servers.jpg" width="210" alt="Servers Screen" /><br/>
-      <b>Live Servers &amp; Ping</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="media/settings_1.jpg" width="210" alt="Performance Settings" /><br/>
-      <b>120 FPS &amp; RP Controls</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="media/settings_2.jpg" width="210" alt="Game Files and Support" /><br/>
-      <b>1-Tap Auto Game Files</b>
-    </td>
+    <td align="center" width="25%"><img src="media/poster_1.jpg" width="100%" alt="Enter the Empire" /></td>
+    <td align="center" width="25%"><img src="media/poster_2.jpg" width="100%" alt="Jump Right In" /></td>
+    <td align="center" width="25%"><img src="media/poster_3.jpg" width="100%" alt="Play Your Way" /></td>
+    <td align="center" width="25%"><img src="media/poster_4.jpg" width="100%" alt="Ready in Minutes" /></td>
   </tr>
 </table>
 </div>
 
 ---
 
-## Why Players Choose Empire Roleplay
+## Built for Real Players
 
-| Feature | Experience |
-| :--- | :--- |
-| **1-Tap Auto Game Installer** | Forget ZArchiver or copying folders manually. Install the APK, tap **Download & Install**, and play in minutes — **100% zero root**. |
-| **Universal 32-bit & 64-bit Engine** | Runs smoothly on every Android phone — from budget 32-bit devices to 120 Hz flagships. |
-| **Bengali Edition AAA Studio UI** | Custom Obsidian-Gold interface with exclusive Bengali GTA-style artwork, smooth haptics, and zero clutter. |
-| **Built for Serious Mobile RP** | Optional **Quick RP Command Bar** (`/me`, `/do`, `/b`, `/stats`, `/help`, `/anim`), **Modern Empire HUD**, live in-game **TAB Scoreboard**, and voice chat ready. |
-| **1-Tap Performance Tuning** | Instant **30 / 60 / 90 / 120 FPS** limit selector, customizable chat lines, Auto Aim Assist, and Custom Mod support. |
-| **Official & Tamper-Protected** | Cryptographically signed official studio build — safe, verified, and free from third-party modifications. |
+- **Zero Hassle Setup** — No file managers, no manual extracting. Install the app, tap **Download & Install**, and you are in the city in minutes.
+- **Smooth on Almost Any Phone** — Choose your preferred frame rate up to **120 FPS** or pick an **Empire Boost** performance profile matched to your device.
+- **Custom In-Game Shortcuts** — Create your own floating command and RP buttons right inside the game, drag them anywhere on screen, and fire actions with a single tap.
+- **Live Driving Speedometer** — Optional digital speedometer shows your real-time speed, vehicle condition, engine, lights, and lock status whenever you get behind the wheel.
+- **Instant Bengali RP Names** — Stuck picking a character name? Tap the dice icon to generate a fresh, realistic roleplay name in one click.
+- **Crystal-Clear Voice & In-Game Music** — Talk naturally with players around you and listen to live car radios and server music anywhere in the city.
 
 ---
 
-## Quick Installation Guide
+## How to Start Playing
 
-> **Takes less than 2 minutes — no extra apps needed!**
-
-### Step 1 — Download & Install the Launcher
-1. Tap the **[Download Empire Roleplay APK](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest/download/EmpireRoleplay-Release.apk)** button above (`37 MB`).
-2. Open the downloaded `.apk` file. If Android asks, enable **"Allow from this source"** and tap **Install**.
-
-### Step 2 — Download Game Files Inside the App
-1. Open **Empire Roleplay**.
-2. Go to **Settings → Check / Download game files** (or tap **Play** on the Official Server).
-3. Tap **Download & Install** — the launcher automatically downloads (`~683 MB`) and sets up all game files for you.
-
-### Step 3 — Set Your Roleplay Name & Enter the City
-1. Go to **Settings → Character Nickname** and enter your RP name in `FirstName_LastName` format (example: `Arafat_Rahman`).
-2. Tap the **Play** button on **Empire Roleplay [MOB/PC]** and hit **Connect**!
+1. **Download the App**
+   Tap **[Download for Android](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest/download/EmpireRoleplay-Release.apk)** (`39 MB`) and install it. *(If Android asks, allow installation from your browser.)*
+2. **Download Game Files Inside the App**
+   Open **Empire Roleplay**, tap **Play** (or go to **Settings → Check / Download game files**), and hit **Download & Install**. The launcher sets everything up for you automatically.
+3. **Create Your Character Name & Join**
+   Pick your roleplay name in `FirstName_LastName` format (or tap the dice button to generate one), then tap **Connect** on **Empire Roleplay [MOB/PC]**!
 
 ---
 
-## Official Server Information
+## Official Server
 
-| Field | Details |
-| :--- | :--- |
-| **Server Name** | `Empire Roleplay [MOB/PC]` |
-| **Server IP & Port** | `15.235.128.112:7033` *(Long-press the server card in-app to copy)* |
-| **Platform** | Cross-Play — Android Mobile & PC |
-| **Discord Community** | **[discord.gg/empirebd](https://discord.gg/empirebd)** |
+<div align="center">
+
+| Server | Address | Cross-Play | Community |
+| :---: | :---: | :---: | :---: |
+| **Empire Roleplay [MOB/PC]** | `15.235.128.112:7033` | Mobile &amp; PC | **[discord.gg/empirebd](https://discord.gg/empirebd)** |
+
+</div>
 
 ---
 
-## Need Help? (Quick FAQ)
+## Quick Questions
 
 <details>
-<summary><b>Android says "App not installed" or "Unknown sources"?</b></summary>
+<summary><b>Android says "Install blocked" or "Unknown app"?</b></summary>
 <br/>
-Go to your phone's <b>Settings → Security → Install unknown apps</b>, allow your browser/file manager, and tap the APK again. If you have an older test build installed, uninstall it first.
+Open your phone's <b>Settings → Allow from this source</b> for your browser or file manager, then tap the downloaded file again.
 </details>
 
 <details>
-<summary><b>How much free storage do I need?</b></summary>
+<summary><b>How much free space do I need on my phone?</b></summary>
 <br/>
-Keep at least <b>2.2 GB</b> of free internal storage for smooth download and extraction of the game files.
+Make sure you have at least <b>2.2 GB</b> of free storage before downloading the game files inside the app.
 </details>
 
 <details>
-<summary><b>Where do I report bugs or get player support?</b></summary>
+<summary><b>Need help or want to join events &amp; giveaways?</b></summary>
 <br/>
-Open <b>Settings → Copy device info</b> (or <b>Copy crash log</b>) inside the launcher and share it in our official Discord: <a href="https://discord.gg/empirebd">discord.gg/empirebd</a>.
+Join our official Discord server at <a href="https://discord.gg/empirebd">discord.gg/empirebd</a> — our community and staff are always there to help.
 </details>
 
 ---
 
 <div align="center">
 
-**© Empire Roleplay Studio** — All Rights Reserved.
-
-*Join the community at [discord.gg/empirebd](https://discord.gg/empirebd)*
+**© Empire Roleplay** &nbsp;•&nbsp; [Join Discord](https://discord.gg/empirebd) &nbsp;•&nbsp; [Download Latest Version](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest/download/EmpireRoleplay-Release.apk)
 
 </div>
