@@ -6,7 +6,7 @@
 
 **Next-Generation Mobile & PC Cross-Play Roleplay Launcher — Crafted for Bangladesh**
 
-[![Version](https://img.shields.io/badge/Version-v1.0_Official-E8C568?style=for-the-badge&logo=android&logoColor=090A0E)](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.1_Stable-E8C568?style=for-the-badge&logo=android&logoColor=090A0E)](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-32--bit_%26_64--bit-181A24?style=for-the-badge&labelColor=090A0E)](https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest)
 [![Zero Root](https://img.shields.io/badge/Auto_Installer-No_ZArchiver_Needed-34D399?style=for-the-badge&labelColor=090A0E)](#quick-installation-guide)
 [![Discord](https://img.shields.io/badge/Join_Discord-discord.gg%2Fempirebd-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/empirebd)
@@ -14,7 +14,7 @@
 <br/>
 
 <a href="https://github.com/nemesismr008/empire-roleplay-cdn/releases/latest/download/EmpireRoleplay-Release.apk">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_EMPIRE_ROLEPLAY_APK_(37_MB)-E8C568?style=for-the-badge&logoColor=090A0E" height="46" alt="Download Empire Roleplay APK" />
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_EMPIRE_ROLEPLAY_APK_(39_MB)-E8C568?style=for-the-badge&logoColor=090A0E" height="46" alt="Download Empire Roleplay APK" />
 </a>
 &nbsp;&nbsp;
 <a href="https://discord.gg/empirebd">
